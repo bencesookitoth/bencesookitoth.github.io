@@ -3,7 +3,7 @@ base_url = "https://bencesookitoth.github.io/"
 
 # Site title and description
 title = "Bence Soóki-Tóth"
-description = "MSc student at Aarhus University and researcher at Eötvös Loránd University, working on cryptoeconomics, proof systems, multi-party computation and zero-knowledge."
+description = "MSc student at Aarhus University, working on cryptoeconomics, proof systems, and multi-party computation."
 
 # Whether to automatically compile all Sass files in the sass directory
 compile_sass = true

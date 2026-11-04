@@ -28,6 +28,9 @@
     {% if section.description %}
       {% set page_description = section.description %}
     {% endif %}
+    {% if section.extra.seo_title %}
+      {% set page_title = section.extra.seo_title %}
+    {% endif %}
     {% set canonical_url = section.permalink %}
   {% endif %}
 
@@ -86,7 +89,7 @@
           "@type": "Person",
           "@id": "{{ config.base_url }}#person",
           "name": "Bence Soóki-Tóth",
-          "alternateName": ["Bence Sooki-Toth", "Bence Soóki Tóth", "Bence Sooki Toth", "Bence Sookitoth"],
+          "alternateName": ["Bence Sooki-Toth", "Bence Soóki Tóth", "Bence Sooki Toth", "Bence Sookitoth", "Soóki-Tóth Bence"],
           "url": "{{ config.base_url }}",
           "image": {
             "@type": "ImageObject",
@@ -101,26 +104,28 @@
           "sameAs": [
             "https://github.com/bencesookitoth",
             "https://x.com/bencesookitoth",
-            "https://scholar.google.com/citations?user=pHUa0aQAAAAJ"
+            "https://scholar.google.com/citations?user=pHUa0aQAAAAJ",
+            "https://www.linkedin.com/in/bencesookitoth/",
+            "https://orcid.org/0009-0007-8731-3913"
           ],
-          "jobTitle": ["Cryptography Researcher", "Research Assistant"],
+          "jobTitle": ["Cryptography Researcher", "Teaching Assistant"],
           "worksFor": {
             "@type": "CollegeOrUniversity",
-            "name": "Eötvös Loránd University",
-            "url": "https://www.elte.hu/en/"
+            "name": "Aarhus University",
+            "url": "https://cs.au.dk/"
           },
           "affiliation": [
             {
               "@type": "CollegeOrUniversity",
               "name": "Aarhus University",
               "url": "https://cs.au.dk/"
-            },
-            {
-              "@type": "CollegeOrUniversity",
-              "name": "Eötvös Loránd University",
-              "url": "https://www.elte.hu/en/"
             }
           ],
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Eötvös Loránd University",
+            "url": "https://www.elte.hu/en/"
+          },
           "knowsAbout": [
             "Cryptoeconomics",
             "Mechanism Design",

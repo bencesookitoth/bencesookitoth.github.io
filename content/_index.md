@@ -1,6 +1,9 @@
 +++
 title = "Bence Soóki-Tóth"
-description = "MSc student at Aarhus University and researcher at Eötvös Loránd University, working at the intersection of cryptography and game theory."
+description = "MSc student at Aarhus University, working at the intersection of cryptography and game theory: cryptoeconomics, proof systems, and MPC."
+
+[extra]
+seo_title = "Bence Soóki-Tóth | Cryptography Researcher, Aarhus University"
 +++
 
 <div class="intro">
@@ -11,11 +14,11 @@ description = "MSc student at Aarhus University and researcher at Eötvös Lorá
 MSc @ [Aarhus University](https://cs.au.dk/)
 
 * [scholar](https://scholar.google.com/citations?user=pHUa0aQAAAAJ&hl=en&authuser=2)
-* [linkedin](https://www.linkedin.com/in/stbence/)
+* [linkedin](https://www.linkedin.com/in/bencesookitoth/)
 * [github](https://github.com/bencesookitoth)
 
 </div>
-<img class="intro-photo" src="/Bence_Sooki_Toth_480.jpeg" alt="Bence Soóki-Tóth" width="160" height="160">
+<img class="intro-photo" src="/Bence_Sooki_Toth_480.jpeg" srcset="/Bence_Sooki_Toth_small.jpeg 640w, /Bence_Sooki_Toth_480.jpeg 1254w" sizes="210px" alt="Bence Soóki-Tóth" width="160" height="160">
 </div>
 
 I am looking for research internships for the Summer of 2027! If you have any open positions, please take a look at my [CV](/Bence_Sooki_Toth_CV.pdf). If you feel that my profile fits your vacancy, please feel free to reach out!
