@@ -51,7 +51,7 @@ I am looking for research internships for the Summer of 2027! If you have any op
   * *Aarhus Crypto Seminar (March 2026)* · [slides](/Bribers_AU_Crypto_Seminar.pdf)
   * *Financial Cryptography and Data Security (FC'26)* · [slides](/Bribers_FC.pdf)
 * **Private Delegation of (Non-)Membership Proof Updates in Cryptographic Accumulators**
-  * *[Nordicrypt 2026](https://www.nordicrypt.com/nordicrypt-fall-2026/) (Oct 2026)* · slides
+  * *[Nordicrypt 2026](https://www.nordicrypt.com/nordicrypt-fall-2026/) (Oct 2026)* · [slides](/Nordicrypt26.pdf)
 
 ## RESEARCH EXPERIENCE
 
