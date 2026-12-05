@@ -34,7 +34,7 @@ I am looking for research internships for the Summer of 2027! If you have any op
 
 ## PUBLICATIONS
 
-* [Bribers, Bribers on The Chain, Is Resisting All in Vain? Trustless Consensus Manipulation Through Bribing Contracts](https://fc26.ifca.ai/preproceedings/95.pdf)  
+* [Bribers, Bribers on The Chain, Is Resisting All in Vain? Trustless Consensus Manipulation Through Bribing Contracts](https://link.springer.com/chapter/10.1007/978-3-032-36694-8_8)  
   **Bence Soóki-Tóth<sup>&ast;</sup>**, István András Seres<sup>&ast;</sup>, Kamilla Kara, Ábel Nagy, Balázs Pejó, Gergely Biczók (<sup>&ast;</sup>equal contribution)
 
   *Financial Cryptography and Data Security 2026 (FC'26)*  
