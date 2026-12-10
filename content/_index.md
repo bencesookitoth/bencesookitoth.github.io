@@ -35,13 +35,13 @@ I am looking for research internships for the Summer of 2027! If you have any op
 
 ## PUBLICATIONS
 
-* [Bribers, Bribers on The Chain, Is Resisting All in Vain? Trustless Consensus Manipulation Through Bribing Contracts](https://link.springer.com/chapter/10.1007/978-3-032-36694-8_8)  
+* [Bribers, Bribers on The Chain, Is Resisting All in Vain? Trustless Consensus Manipulation Through Bribing Contracts](https://link.springer.com/chapter/10.1007/978-3-032-36694-8_8) (FC'26)
   **Bence Soóki-Tóth<sup>&ast;</sup>**, István András Seres<sup>&ast;</sup>, Kamilla Kara, Ábel Nagy, Balázs Pejó, Gergely Biczók (<sup>&ast;</sup>equal contribution)
-
-  *Financial Cryptography and Data Security 2026 (FC'26)*  
 
 ## PREPRINTS
 
+* [Briber's Paradise: Bribing Digital Identities With Digital Currencies](https://eprint.iacr.org/2026/3213.pdf)  
+  **Bence Soóki-Tóth**, Ábel Nagy, Aljosha Judmayer, István András Seres, Nicholas Stifter, Stephen Newman, Gergely Biczók
 * [Private Delegation of (Non-)Membership Proof Updates in Cryptographic Accumulators](https://eprint.iacr.org/2026/832.pdf)  
   **Bence Soóki-Tóth**, Botond Glasz, Alireza Kavousi, István András Seres
 
