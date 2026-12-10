@@ -1,9 +1,9 @@
 +++
 title = "Bence Soóki-Tóth"
-description = "MSc student at Aarhus University, working at the intersection of cryptography and game theory: cryptoeconomics, proof systems, and MPC."
+description = "MSc student at Aarhus University, interested in the intersection of cryptography and game theory."
 
 [extra]
-seo_title = "Bence Soóki-Tóth | Cryptography Researcher, Aarhus University"
+seo_title = "Bence Soóki-Tóth"
 +++
 
 <div class="intro">
