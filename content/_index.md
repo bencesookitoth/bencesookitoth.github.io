@@ -25,6 +25,7 @@ I am looking for research internships for the Summer of 2027! If you have any op
 
 ## NEWS
 
+* *10 Dec 2026*: Our paper "Briber's Paradise: Bribing Digital Identities With Digital Currencies" is now available on [eprint](https://eprint.iacr.org/2026/3213).
 * *20 Oct 2026*: My presentation "Private Delegation of (Non-)Membership Proof Updates in Cryptographic Accumulators" has been accepted at [Nordicrypt 2026](https://www.nordicrypt.com/nordicrypt-fall-2026).
 * *28 Apr 2026*: Our paper, "Private Delegation of (Non-)Membership Proof Updates in Cryptographic Accumulators" is now available on [eprint](https://eprint.iacr.org/2026/832).
 * *14 Apr 2026*: My presentation about trustless consensus manipulation have been accepted to [BSides Aarhus 2026](https://bsidesaarhus.dk/).
